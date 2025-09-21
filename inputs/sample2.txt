@@ -1,0 +1,2 @@
+Belajar bahasa pemrograman Golang sangat menyenangkan.
+Dengan Go, kita bisa membuat aplikasi yang cepat dan efisien.

@@ -1,0 +1,2 @@
+Testing 123! Special characters: @#$%^&*()
+Only letters should be counted, not numbers or symbols.
